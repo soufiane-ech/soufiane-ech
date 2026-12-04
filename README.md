@@ -5,11 +5,11 @@
   <b>Data Science | Machine Learning | Artificial Intelligence</b>
 </p>
 
+
 <p align="center">
-  <img src="[[https://share.google/iuaLst11BnuybxcZ4](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiOcM2ds-HRzWDpqYikikW5fVOxFTdfyhOoPxllDn1NA&s=10)](https://myapi.um6p.ma/sites/default/files/2026-01/UM6P---EMINES_72dpi_0.webp)" 
-       width="280" 
-       alt="EMINES - UM6P"/>
+  <img src="./EMINES.png" width="280" alt="EMINES - UM6P"/>
 </p>
+
 
 <p align="center">
   <a href="https://www.linkedin.com/in/soufiane-ech-chafiy/">
