@@ -1,14 +1,27 @@
 
-# Hi, I'm Soufiane ECH-CHAFIY
+<h1 align="center">Soufiane ECH-CHAFIY</h1>
 
-**Data Science | Machine Learning | Artificial Intelligence**
+<p align="center">
+  <b>Data Science | Machine Learning | Artificial Intelligence</b>
+</p>
 
-I am a final-year engineering student at EMINES – School of Industrial Management, Mohammed VI Polytechnic University (UM6P), specializing in Industrial Data Science.
+<p align="center">
+  <img src="https://share.google/iuaLst11BnuybxcZ4" 
+       width="280" 
+       alt="EMINES - UM6P"/>
+</p>
 
-My interests lie at the intersection of mathematics, machine learning and artificial intelligence, with a particular focus on scientific and engineering applications.
+<p align="center">
+  <a href="https://www.linkedin.com/in/soufiane-ech-chafiy/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soufiane-ech-chafiy/)
+## About Me
 
+- **Education:** Final-year engineering student at EMINES – UM6P, specializing in Industrial Data Science.
+- **Research Experience:** Former research intern at the Federal University of Amazonas (UFAM), Brazil.
+- **Interests:** Machine Learning, Deep Learning, Computer Vision, Generative AI and Mathematical Modeling.
 
 ## Technical Stack
 
