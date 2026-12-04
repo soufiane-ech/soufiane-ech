@@ -5,7 +5,6 @@
   <b>Data Science & Artificial Intelligence</b>
 </p>
 
-
 ## About Me
 
 - **Education:** Final-year engineering student at EMINES – School of Industrial Management, Mohammed VI Polytechnic University (UM6P), specializing in Data Science.
@@ -43,9 +42,6 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-
-
-
 
 ## Contact Me
 
