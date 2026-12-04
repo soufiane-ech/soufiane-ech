@@ -11,17 +11,12 @@
 </p>
 
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/soufiane-ech-chafiy/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
-
 ## About Me
 
-- **Education:** Final-year engineering student at EMINES – UM6P, specializing in Industrial Data Science.
-- **Research Experience:** Former research intern at the Federal University of Amazonas (UFAM), Brazil.
+- **Education:** Final-year engineering student at EMINES – School of Industrial Management, Mohammed VI Polytechnic University (UM6P), specializing in Data Science.
 - **Interests:** Machine Learning, Deep Learning, Computer Vision, Generative AI and Mathematical Modeling.
+- **Research Experience:** Former research intern at the Federal University of Amazonas (UFAM), Brazil, working on Deep Learning and satellite imagery.
+- **Languages:** Arabic, French, English.
 
 ## Technical Stack
 
@@ -53,3 +48,10 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+
+
+
+## Contact Me
+
+- **LinkedIn:** [linkedin.com/in/soufiane-ech-chafiy](https://www.linkedin.com/in/soufiane-ech-chafiy/)
+- **Email:** [YOUR_EMAIL](mailto:soufiane.echchafiy@emines.um6p.ma)
