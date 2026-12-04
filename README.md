@@ -6,11 +6,6 @@
 </p>
 
 
-<p align="center">
-  <img src="./EMINES.png" width="280" alt="EMINES - UM6P"/>
-</p>
-
-
 ## About Me
 
 - **Education:** Final-year engineering student at EMINES – School of Industrial Management, Mohammed VI Polytechnic University (UM6P), specializing in Data Science.
@@ -61,4 +56,10 @@
   <a href="mailto:soufiane.echchafiy@emines.um6p.ma">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="./emines-um6p.png" width="180" alt="EMINES - UM6P"/>
 </p>
