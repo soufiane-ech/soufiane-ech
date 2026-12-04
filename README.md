@@ -61,5 +61,5 @@
 ---
 
 <p align="center">
-  <img src="./emines-um6p.png" width="180" alt="EMINES - UM6P"/>
+  <img src="./EMINES.png" width="180" alt="EMINES - UM6P"/>
 </p>
